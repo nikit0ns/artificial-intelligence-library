@@ -72,6 +72,7 @@
 - **[HeyPi](https://heypi.com/talk) (FREE) - You can engage in free discussion with a chatbot that sounds like ChatGPT.**
 
 ## :memo: Writing & Web SEO
+- **[Sofia](https://www.sofia-post.com/en) (FREEMIUM) - Draft social captions from photos and schedule approved posts through WhatsApp.**
 - **[WriteSonic](https://writesonic.com/) (FREEMIUM) - Writing assistant and text content generator for SEO.**
 - **[Grammarly](https://www.grammarly.com/) (FREE) - Create unique, high-quality content.**
 - **[Paraphrasing Tool](https://paraphrasingtool.ai/) (FREEMIUM) - This AI assistant writes and interprets document.**
